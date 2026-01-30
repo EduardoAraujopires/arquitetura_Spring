@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: arquitetura spring
+  jpa:
+    show_sql: true
+  main:
+    lazy-initialization: false
+app:
+  config:
+    variavel: valor da variavel x
+    valor1: 580
